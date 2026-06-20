@@ -107,4 +107,3 @@ The plan is ready, but implementation is parked because the active decision buff
 
 1. identify the active lane this replaces, or explicitly authorize a Rope revision; and
 2. approve the proposed SwitchBoard mode (`light`).
-

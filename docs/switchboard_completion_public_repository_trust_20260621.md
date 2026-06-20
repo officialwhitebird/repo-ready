@@ -71,4 +71,3 @@ The local implementation is accepted. No push, Release, publication, or live Git
 ## Next Constraint
 
 Decide whether to commit and push this verified change set and enable Private Vulnerability Reporting. After that decision, release the temporary Rope substitution and restore the Professor weekly-accounting item.
-

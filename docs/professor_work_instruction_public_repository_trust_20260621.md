@@ -56,4 +56,3 @@ Do not start the run until the owner has approved both:
 
 - which active Rope lane this work replaces (or an explicit Rope revision); and
 - the proposed `light` mode.
-
