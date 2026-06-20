@@ -1,5 +1,7 @@
 # repo-ready
 
+[![CI](https://github.com/officialwhitebird/repo-ready/actions/workflows/test.yml/badge.svg)](https://github.com/officialwhitebird/repo-ready/actions/workflows/test.yml)
+
 `repo-ready` is a read-only preflight checker for projects that are about to be published or backed up on GitHub.
 
 It catches the boring, expensive mistakes before `git push`: likely secrets, oversized files, missing repository basics, weak `.gitignore` coverage, uncommitted changes, and missing tests.
@@ -82,6 +84,12 @@ Pattern matching is a safety net, not a proof that a repository contains no secr
 python -m pytest
 python -m repo_ready check . --strict
 ```
+
+## Contributing and Security
+
+Please refer to the following documents for contributing guidelines and security reporting policies:
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [SECURITY.md](SECURITY.md)
 
 ## License
 
